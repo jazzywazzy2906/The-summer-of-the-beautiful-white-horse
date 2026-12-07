@@ -1,0 +1,6 @@
+{
+  "name": "The Summer of the Beautiful White Horse",
+  "description": "An interactive 3D spatial walkthrough analyzing William Saroyan's classic short story through the sun-drenched dawn of the San Joaquin Valley.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
